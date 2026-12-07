@@ -487,36 +487,3 @@ address { font-style: normal; }
   .service-choice h3 { font-size: 1.1rem; }
   .mobile-contact .button { font-size: .76rem; gap: .25rem; }
 }
-
-.privacy-trigger {
-  border: 0;
-  padding: 0;
-  background: transparent;
-  color: inherit;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: .2em;
-}
-.consent-panel {
-  position: fixed;
-  z-index: 4;
-  inset: auto 1rem 1rem auto;
-  width: min(29rem, calc(100% - 2rem));
-  padding: 1rem;
-  color: var(--ink);
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: var(--round);
-  box-shadow: 0 .45rem 1.7rem #101b2340;
-  max-height: 65vh;
-  overflow: auto;
-}
-.consent-panel h2 { font-size: 1.14rem; letter-spacing: -.02em; }
-.consent-panel p { margin-block: .4rem .5rem; font-size: .88rem; }
-.consent-options, .consent-actions { display: flex; flex-wrap: wrap; gap: .35rem .65rem; }
-.consent-options label { display: inline-flex; align-items: center; min-height: 2rem; gap: .25rem; font-size: .88rem; }
-.consent-actions { margin-top: .5rem; }
-.consent-actions .button { min-height: 2.6rem; padding-inline: .65rem; font-size: .84rem; }
-@media (max-width: 799px) {
-  .consent-panel { inset: auto .65rem calc(4.55rem + env(safe-area-inset-bottom)) auto; width: min(29rem, calc(100% - 1.3rem)); }
-}

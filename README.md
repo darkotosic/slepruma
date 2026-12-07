@@ -1,32 +1,30 @@
-# Šlep Služba Ruma
+# Šlep Služba Ruma na Cloudflare Pages
 
-Statički sajt za `slepsluzbaruma.com`. HTML, CSS, JavaScript i slike nalaze se u `dist/`.
+Zaseban javni sajt na Cloudflare Pages poddomeni, predviđen za projekat `slepruma`. Statički fajlovi su u `dist/`. Poslovni sajt `slepsluzbaruma.com` koristi sopstveni hosting.
 
-## Cloudflare Pages
+## Podešavanje projekta
 
-Povežite repozitorijum `darkotosic/slepruma` u **Workers & Pages → Create application → Pages → Connect to Git**.
+U **Workers & Pages → Create application → Pages** izaberite **Import an existing Git repository** i repozitorijum `darkotosic/slepruma`.
 
 | Podešavanje | Vrednost |
 | --- | --- |
+| Project name | `slepruma` |
 | Production branch | `main` |
 | Framework preset | `None` |
 | Build command | `exit 0` |
 | Build output directory | `dist` |
-| Root directory | podrazumevani koren repozitorijuma |
+| Root directory | Koren repozitorijuma |
 
-Nakon prvog deploya proverite `pages.dev` adresu, kontakt i preusmerenja. `_headers` postavlja `noindex` na Pages adrese. `_redirects` preusmerava stare PHP URL-ove na njihove odgovarajuće stranice. Canonical, strukturirani podaci i sitemap koriste `https://slepsluzbaruma.com`.
+Koristite `pages.dev` adresu koju Cloudflare dodeli projektu. Konfiguracija projekta obuhvata Git integraciju i statički hosting.
 
-Za glavni domen dodajte zonu u isti Cloudflare nalog. Uporedite Cloudflare DNS zapise sa zapisima kod trenutnog provajdera pre promene nameservera. Kad se zona aktivira, dodajte `slepsluzbaruma.com` u **Pages → Custom domains**. Ako se i `www` seli, konfigurišite trajno preusmerenje na glavni domen koje čuva putanju i query parametre.
+## Kontakt i pretraga
 
-Proverite SSL, status početne i podstranica, stara preusmerenja, zadržavanje Ads parametara, 404 i sitemap. Zadržite prethodni hosting do provere novog javnog izdanja.
+Obrazac sastavlja WhatsApp poruku u pregledaču. Podaci se prosleđuju WhatsApp-u kada posetilac izabere da otvori aplikaciju. U ovoj verziji nema analitičkih tagova.
 
-## Kontakt i podaci
+Pages adrese imaju HTTP oznaku `noindex` da bi postojeći poslovni domen ostao primarni rezultat pretrage. Canonical oznake upućuju na odgovarajuće postojeće stranice poslovnog sajta. Stari PHP putevi otvoreni na Pages adresi preusmeravaju na odgovarajuće statičke stranice.
 
-Obrazac sastavlja poruku u pregledaču, bez upisa na server. Sastavljeni tekst i lokacija prosleđuju se WhatsApp-u tek kada korisnik izabere da otvori aplikaciju. Google Tag Manager se učitava na glavnom domenu samo uz izbor posetioca. Događaji koje sajt prosleđuje označavaju kontakt kanal i putanju stranice.
-
-Provera sintakse
+Provera JavaScript sintakse
 
 ```sh
 node --check dist/script.js
-node --check dist/tracking.js
 ```
