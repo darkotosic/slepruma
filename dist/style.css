@@ -181,6 +181,8 @@ address { font-style: normal; }
 .hero h1 span { color: var(--yellow); }
 .hero-lead { margin-top: 1.35rem; max-width: 28rem; color: #e0e7e9; font-size: clamp(1rem, 1.3vw, 1.14rem); }
 .hero-actions { margin-top: 1.75rem; }
+.hero-message { margin-top: .4rem; }
+.hero-message a { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; font-size: .9rem; }
 .hero-actions .button { min-height: 3.55rem; padding-inline: 1.25rem; }
 .hero-actions .button-primary { font-size: 1.07rem; font-variant-numeric: tabular-nums; }
 .quick-strip { background: var(--white); border-bottom: 1px solid var(--line); }
