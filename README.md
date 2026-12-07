@@ -21,7 +21,7 @@ Koristite `pages.dev` adresu koju Cloudflare dodeli projektu. Konfiguracija proj
 
 Obrazac sastavlja WhatsApp poruku u pregledaču. Podaci se prosleđuju WhatsApp-u kada posetilac izabere da otvori aplikaciju. U ovoj verziji nema analitičkih tagova.
 
-Pages adrese imaju HTTP oznaku `noindex` da bi postojeći poslovni domen ostao primarni rezultat pretrage. Canonical oznake upućuju na odgovarajuće postojeće stranice poslovnog sajta. Stari PHP putevi otvoreni na Pages adresi preusmeravaju na odgovarajuće statičke stranice.
+Produkcijske stranice imaju kanonske URL-ove na `https://slepruma.pages.dev` i sitemap na `/sitemap.xml`. Cloudflare preview adrese imaju zaglavlje `X-Robots-Tag: noindex`. Stari PHP putevi otvoreni na Pages adresi preusmeravaju na odgovarajuće statičke stranice.
 
 Provera JavaScript sintakse
 

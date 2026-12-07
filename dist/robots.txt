@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://slepruma.pages.dev/sitemap.xml
